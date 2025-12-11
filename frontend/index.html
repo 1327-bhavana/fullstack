@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Front End Template</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f0f0f0;
+        }
+
+        /* Navbar */
+        nav {
+            background: #333;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        /* Hero section */
+        .hero {
+            height: 60vh;
+            background: linear-gradient(to right, #4CAF50, #2196F3);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin: 15px 0;
+        }
+        .hero button {
+            padding: 12px 25px;
+            border: none;
+            background: white;
+            color: #333;
+            font-size: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 20px;
+            padding: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .card {
+            width: 280px;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo"><h2>My Website</h2></div>
+        <div>
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to the Front End Project</h1>
+        <p>Build clean, modern and responsive UI designs easily.</p>
+        <button>Get Started</button>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards">
+        <div class="card">
+            <h3>Fast</h3>
+            <p>Super quick loading and smooth performance.</p>
+        </div>
+        <div class="card">
+            <h3>Responsive</h3>
+            <p>Works perfectly on mobile, tablet and desktop.</p>
+        </div>
+        <div class="card">
+            <h3>Modern</h3>
+            <p>Clean UI components for any project type.</p>
+        </div>
+    </section>
+
+</body>
+</html>
